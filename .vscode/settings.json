@@ -1,0 +1,18 @@
+{
+  "typescript.tsdk": "node_modules/typescript/lib", // Forces VS Code to use the project's local TypeScript version
+  "typescript.enablePromptUseWorkspaceTsdk": true,
+  "files.exclude": {
+    // Hides compiled JavaScript files in the Explorer
+    "**/*.js": {
+      "when": "$(basename).ts"
+    },
+    "**/*.js.map": {
+      "when": "$(basename).ts"
+    },
+    "**/*.d.ts": {
+      "when": "$(basename).ts"
+    }
+  },
+  "editor.formatOnSave": true, // Automatically formats code on save
+  "editor.defaultFormatter": "esbenp.prettier-vscode" // Example: using Prettier as the default formatter
+}
